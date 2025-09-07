@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+         <title>Anastasia</title>
+         <link rel="stylesheet" type="text/css"href="jane.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    *{
+	margin: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins',sans-serif;
+	text-decoration: none;
+	list-style: none;
+}
+body{
+	font-family: Calibri, serif;
+	min-height: 60vh;
+	background-image: url(bg2.png);
+	background-position: top;
+	background-size: cover;
+	position: center;
+}
+header{
+	display: flex;
+	align-items: center;
+	justify-content: absolute;
+	height: 80px;
+	width: 100%;
+	position: sticky;
+	top: 0;
+	box-shadow: 0 5px 15px;
+	backround: transparent;
+	backdrop-filter: blur 15px;
+	z-index: 999;
+        background-image: url(bg3.png);
+
+
+}
+.logo{
+	display: flex;
+	position: right;
+	width: 80px;
+	cursor: pointer;
+	height: auto;
+
+}
+.navbar{
+	display: flex;
+}
+.navbar a{
+	color: black;
+	font-size: 1.1rem;
+	font-weight: 500;
+	padding: 5px 0;
+	margin: 0px 30px;
+	transition: all .50s ease;
+}
+.navbar a:hover{
+	color: red; 
+
+}
+.navbar a:active{
+	color: red; 
+}
+.main{
+	display: flex;
+	align-items: center;
+	
+}
+.main a{
+	margin-right: 25px;
+	margin-left: 10px;
+	color: red;
+	font-size: 1.1rem;
+	font-weight: 500;
+	transition: all .50s ease;
+}
+.nav-image2{
+	height: 550px;
+	width: 1266px;
+	position: absolute;
+}
+  .categories {
+      text-align: center;
+      margin: 35px 35px;
+    }
+    .categories button {
+      background: #d63384;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      margin: 10px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .categories button:hover {
+      background: #a61e64;
+    }
+   
+  .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+   
+}   
+     .product img {
+      max-width: 40%;
+      border-radius: 10px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1rem;
+
+    }
+    .back-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #d63384;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    .back-btn:hover {
+      background: #a61e64;
+    }
+
+    .footer{
+  	background-color: #ff9999;
+  	color: white;
+  	padding: 5px 10px;
+  	text-align: right bottom;
+	margin-top: 10px;
+}
+
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: left;
+  	gap: 6px;
+	padding: 1px;
+}
+.social-icons{
+ 	display: flex;
+  	gap: 20px;
+}
+.social-icons a{
+  	color: black;
+  	font-size: 14px;
+}
+ 
+</style>
+</head>
+<body>
+
+<header>
+		<img src="Logo.jpg" class="logo">
+
+	<ul class="navbar">
+			<li><a href="index.html" class="active-link">Home</a></li>
+			<li><a href="shop.html">Shop</a></li>
+			<li><a href="blog.html">Blog</a></li>
+			<li><a href="about.html">About Us</a></li>
+			<li><a href="Contact.html">Contact Us</a></li>
+
+	</ul>
+</header>
+ <div class="categories">
+    <button onclick="location.href='lipsticks.html'">Lipsticks</button>
+    <button onclick="location.href='eyeshadows.html'">Eyeshadows</button>
+    <button onclick="location.href='foundations.html'">Foundations</button>
+    <button onclick="location.href='brows.html'">Brow Products</button>
+  </div>
+
+    <div class="products">
+    <div class="product">
+      <img src="pencil.jpg" alt="Brow Product 1">
+      <h3>Brow Pencil</h3>
+      <p>$28</p>
+    </div>
+    <div class="product">
+      <img src="promade.jpg" alt="Brow Product 2">
+      <h3>Brow Pomade</h3>
+      <p>$30</p>
+    </div>
+    <div class="product">
+      <img src="gel.jpg" alt="Brow Product 3">
+      <h3>Brow Gel</h3>
+      <p>$25</p>
+    </div>
+    <div class="product">
+      <img src="powder.jpg" alt="Brow Product 4">
+      <h3>Brow Powder</h3>
+      <p>$27</p>
+    </div>
+    <div class="product">
+      <img src="brow.jpg" alt="Brow Product 5">
+      <h3>Brow Highlighter</h3>
+      <p>$26</p>
+    </div>
+    <div class="product">
+      <img src="kit.jpg" alt="Brow Product 6">
+      <h3>Brow Kit</h3>
+      <p>$35</p>
+    </div>
+  </div>
+    
+	<footer class="footer">
+  		<div class="footer-container">
+    		<p>For Project Purposes Only</p>
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/share/Jgndsk?mibexted=ZbWKL/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/itsme_qtjane" target="_blank"><i class="fab fa-instagram"></i></a>
+      				<a href="https://wa.me/959707077219" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    			</div>
+ 		</div>
+	</footer>			
+</body>
+</html>
